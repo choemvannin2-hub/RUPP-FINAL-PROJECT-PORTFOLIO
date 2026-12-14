@@ -37,8 +37,12 @@ body{
 /* NAVIGATION BAR */
 /* ================================== */
 nav{
+    position: fixed;
+    width: 100%;
     display: flex;
     justify-content: space-between;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--color-black-10);
     padding-left: 150px;
     padding-right: 200px;
@@ -69,15 +73,31 @@ nav{
     align-items: center;
 }
 .nav-list ul li a{
+    position: relative;
     font-size: 1rem;
     text-decoration: none;
     color: var(--color-black-90);
 }
 .nav-list ul li a:last-child{
+    position: relative;
     color: #f5f5f5;
     background: #000;
     padding: 10px 20px;
     border-radius: 50px;
+}
+.nav-list ul li a:not(:last-child):before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 1px;
+    width: 100%;
+    background: #000;
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+.nav-list ul li a:not(:last-child):hover::before{
+    transform: scale(1);
 }
 
 
@@ -94,7 +114,7 @@ main{
 .hero{
     display: grid;
     grid-template-columns: 3fr 1fr;
-    padding-bottom: 120px;
+    padding: 120px 0;
 }
 .hero-title{
     line-height: 4rem;
@@ -187,3 +207,58 @@ main{
 /* ================================== */
 /* ANIMATION */
 /* ================================== */
+.light-sweep-4::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35%;
+    height: 100%;
+    background: linear-gradient(
+        115deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.08) 25%,
+        rgba(255, 255, 255, 0.5) 50%,
+        rgba(255, 255, 255, 0.08) 75%,
+        transparent 100%
+    );
+  animation: light-sweep 4s ease-in-out infinite;
+}
+.light-sweep-10::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35%;
+    height: 100%;
+    background: linear-gradient(
+        115deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.3) 25%,
+        rgba(255, 255, 255, 0.8) 50%,
+        rgba(255, 255, 255, 0.3) 75%,
+        transparent 100%
+    );
+  animation: light-sweep 10s ease-in-out infinite;
+}
+@keyframes light-sweep{
+    0%{
+    opacity: 0;
+    transform: translateX(-60%);
+    }
+    5%{
+        opacity: 0.9;
+    }
+    22%{
+        opacity: 0.9;
+    }
+    25%,
+    99%{
+        opacity: 0;
+        transform: translateX(250%);
+    }
+    100%{
+        opacity: 0;
+        transform: translateX(0%);
+    }
+}
