@@ -1,62 +1,62 @@
-let themeToggle = document.getElementById('theme-toggle');
-themeToggle.textContent = "Dark Mode";
+const themeToggle = document.getElementById('theme-toggle');
+const sunIcon = '<i class="fa-regular fa-sun"></i>';
+const moonIcon = '<i class="fa-regular fa-moon"></i>';
 
-themeToggle.addEventListener("click", ()=>{
-    if(themeToggle.textContent == "Dark Mode"){
-        themeToggle.textContent = "Light Mode"
-        document.body.classList.add("dark-mode");
-        themeToggle.classList.remove("light-sweep-4");
-    }else{
-        themeToggle.textContent = "Dark Mode"
-        document.body.classList.remove("dark-mode");
-        themeToggle.classList.add("light-sweep-4");
-    }
-})
-
-
-
-function getInfo() {
-return {
-    name: 'Choem Vannin',
-    role: 'Junior Developer',
-    education: 'Bachelor of Science in Computer Science & Engineering',
-    stack: ['React.js', 'Bootstrap', 'PHP', 'Laravel'],
-    openToLearning: true
-};
+function setThemeIcon() {
+  const isDark = document.body.classList.contains('dark-mode');
+  themeToggle.innerHTML = isDark ? sunIcon : moonIcon;
 }
+setThemeIcon();
 
-console.log(getInfo());
+themeToggle.addEventListener('click', () => {
+  document.body.classList.toggle('dark-mode');
+  themeToggle.classList.toggle('light-sweep-4');
+  setThemeIcon();
+});
 
-
-
-
-let card1 = document.querySelector('.about-card-1');
-let card2 = document.querySelector('.about-card-2');
-let card3 = document.querySelector('.about-card-3');
-
-card1.addEventListener('mouseenter', ()=>{
-    card2.classList.add('blur');
-    card3.classList.add('blur');
+// HERO SECTION CARD
+const info = document.querySelector('.info');
+const profile = document.querySelector('.profile');
+const hero_card = document.querySelector('.hero-card');
+info.addEventListener('click', ()=>{
+    hero_card.style.transform = 'rotateY(180deg)';
+    profile.classList.remove('btn-switch-active');
+    info.classList.add('btn-switch-active');
 })
-card1.addEventListener('mouseleave', ()=>{
-    card2.classList.remove('blur');
-    card3.classList.remove('blur');
-})
-
-card2.addEventListener('mouseenter', ()=>{
-    card1.classList.add('blur');
-    card3.classList.add('blur');
-})
-card2.addEventListener('mouseleave', ()=>{
-    card1.classList.remove('blur');
-    card3.classList.remove('blur');
+profile.addEventListener('click', ()=>{
+    hero_card.style.removeProperty('transform');
+    info.classList.remove('btn-switch-active');
+    profile.classList.add('btn-switch-active');
 })
 
-card3.addEventListener('mouseenter', ()=>{
-    card2.classList.add('blur');
-    card1.classList.add('blur');
+// ABOUT SECTION CARD 
+const about_card1 = document.querySelector('.about-card-1');
+const about_card2 = document.querySelector('.about-card-2');
+const about_card3 = document.querySelector('.about-card-3');
+
+about_card1.addEventListener('mouseenter', ()=>{
+    about_card2.classList.add('blur');
+    about_card3.classList.add('blur');
 })
-card3.addEventListener('mouseleave', ()=>{
-    card2.classList.remove('blur');
-    card1.classList.remove('blur');
+about_card1.addEventListener('mouseleave', ()=>{
+    about_card2.classList.remove('blur');
+    about_card3.classList.remove('blur');
+})
+
+about_card2.addEventListener('mouseenter', ()=>{
+    about_card1.classList.add('blur');
+    about_card3.classList.add('blur');
+})
+about_card2.addEventListener('mouseleave', ()=>{
+    about_card1.classList.remove('blur');
+    about_card3.classList.remove('blur');
+})
+
+about_card3.addEventListener('mouseenter', ()=>{
+    about_card2.classList.add('blur');
+    about_card1.classList.add('blur');
+})
+about_card3.addEventListener('mouseleave', ()=>{
+    about_card2.classList.remove('blur');
+    about_card1.classList.remove('blur');
 })

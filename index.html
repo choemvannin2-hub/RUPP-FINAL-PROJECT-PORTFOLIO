@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RUPP-PORTFOLIO-CHOEMVANNIN</title>
+    <title>RUPP-CHOEMVANNIN-PORTFOLIO</title>
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" referrerpolicy="no-referrer" />
 </head>
@@ -23,7 +23,7 @@
                         <a href="#about">About</a>
                         <a href="#skill">Skills</a>
                         <a href="#contact">Contact</a>
-                        <button id="theme-toggle" class="light-sweep-4" type="button"> </button>
+                        <button id="theme-toggle" class="light-sweep-4" type="button"> <i class="fa-regular fa-moon"></i> </button>
                     </li>
                 </ul>
             </div>
@@ -40,12 +40,38 @@
                     <h2 class="hero-title-name">VANNIN</h2>
                 </div>
 
-                <div>
-                    <div class="hero-img card-front">
-                        <img src="./image/Profile.JPG" alt="choemvannin">
+                <div class="hero-profile">
+                    <div class="btn-switch">
+                        <span class="profile btn-switch-active"><i class="fa-solid fa-user"></i>Profile</span>
+                        <span class="info"><i class="fa-solid fa-address-card"></i>Info</span>
                     </div>
-                    <div class="card-back">
+                    <div class="hero-card">
+                        <div class="hero-img card-front">
+                            <img src="./image/Profile.JPG" alt="choemvannin" style="width: 100%; height: 100%;">
+                        </div>
+                        <div class="card-back">
+    <pre>
+        <code style="font-weight: bold;">
+        {
 
+        <span style="color: #7dd3fc;">"name"</span>: <span style="color: #86efac;">"Choem Vannin"</span>,
+
+        <span style="color: #7dd3fc;">"role"</span>: <span style="color: #86efac;">"A size-XS developer"</span>,
+
+        <span style="color: #7dd3fc;">"in_relationship"</span>: <span style="color: #f472b6;">false</span>,
+
+        <span style="color: #7dd3fc;">"location"</span>: <span style="color: #86efac;">"Kamboul, Phnom Penh"</span>,
+
+        <span style="color: #7dd3fc;">"stack"</span>: <span style="color: #86efac;">["Java", "Spring Boot", "Php",
+
+                            "Laravel", "React", "Vue"]</span>,
+
+        <span style="color: #7dd3fc;">"open_to_work"</span>: <span style="color: #f472b6;">true</span>
+
+        }
+        </code>
+    </pre>
+                        </div>
                     </div>
                 </div>
 
@@ -57,7 +83,7 @@
                     </p>
 
                     <div>
-                        <a href="https://github.com/choemvannin2-hub">
+                        <a href="https://github.com/choemvannin2-hub" target="_blank">
                             Explore my work
                             <span>-></span>
                         </a>
@@ -79,7 +105,7 @@
                         <span style="font-weight: bold;">about.js</span>
                     </div>
                     <div class="about-vscode-body">
-                        <img src="./image/infoVSCode.png" style="width: 100%;" alt="">
+                        <img src="./image/infoVSCode2.png" style="width: 100%;" alt="">
                         <div>
                             <a href="https://github.com/choemvannin2-hub" target="_blank"><i class="fa-brands fa-github"></i></a>
                             <a href="mailto:choemvannin2@gmail.com" target="_blank"><i class="fa-brands fa-google"></i></a>
@@ -133,5 +159,7 @@
         
     </div>
 </body>
-<script src="./function.js"></script>
+
+<!-- defer use to reload js -->
+<script src="./function.js" defer></script> 
 </html>
