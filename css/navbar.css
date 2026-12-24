@@ -146,8 +146,9 @@ nav {
         align-content: center;
         display: block;
     }
-
+    
     .nav-menu button{
+        color: var(--color-white);
         border: none;
         background: none;
         font-size: 1.2rem;
