@@ -26,3 +26,15 @@ function handleMenu(){
         navList.style.display = 'none';
     }
 }
+
+// console.log(window);
+window.addEventListener('resize', ()=>{
+    const screenSize = window.matchMedia('(max-width: 767px)');
+    // console.log(screenSize.matches);
+    if(!screenSize.matches){
+        document.getElementById('main-title').style.display = 'block'
+        document.querySelector('.nav-list').style.display = 'flex';
+    }else{
+        handleMenu();
+    }
+})

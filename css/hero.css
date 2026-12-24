@@ -167,3 +167,7 @@
     box-shadow: 0 12px 28px var(--color-shadow);
     background-color: var(--color-card-bg);
 }
+
+@media (max-width: 767px) {
+    
+}
