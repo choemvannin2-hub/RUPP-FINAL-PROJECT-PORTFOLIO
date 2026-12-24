@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-main);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --font-main: "Manrope", sans-serif;
+    --leading-base: 1.6;
+
+    --color-background: #f3f0e8;
+    --color-foreground: #171914;
+    --color-white: #191818;
+
+    --color-ink: #000000;
+    --color-stroke: #111111;
+    --color-pill-bg: #000000;
+    --color-pill-text: #f5f5f5;
+    --color-card-border: #ffffff;
+    --color-card-bg: #f3f4f6;
+    --color-shadow: rgba(0, 0, 0, 0.14);
+    --color-glass-bg: rgb(255 255 255 / 25%);
+    --color-border-subtle: rgb(0 0 0 / 10%);
+    --color-border-muted: rgb(0 0 0 / 20%);
+    --color-text-muted: rgb(0 0 0 / 55%);
+    --color-text-soft: rgb(0 0 0 / 65%);
+    --color-text-strong: rgb(0 0 0 / 90%);
+
+    --color-black-10: rgb(0 0 0 / 10%);
+    --color-black-20: rgb(0 0 0 / 20%);
+    --color-black-55: rgb(0 0 0 / 55%);
+    --color-black-65: rgb(0 0 0 / 65%);
+    --color-black-90: rgb(0 0 0 / 90%);
+    --color-white-25: rgb(255 255 255 / 25%);
+    --color-white-60: rgb(255 255 255 / 60%);
+}
+
+.dark-mode {
+    --color-background: #171914;
+    --color-foreground: #f3f0e8;
+    --color-white: #f5f2eb;
+
+    --color-ink: #f3f0e8;
+    --color-stroke: #f3f0e8;
+    --color-pill-bg: #f3f0e8;
+    --color-pill-text: #171914;
+    --color-card-border: #2a2d25;
+    --color-card-bg: #1f221b;
+    --color-shadow: rgba(0, 0, 0, 0.55);
+    --color-glass-bg: rgb(23 25 20 / 55%);
+    --color-border-subtle: rgb(255 255 255 / 10%);
+    --color-border-muted: rgb(255 255 255 / 20%);
+    --color-text-muted: rgb(255 255 255 / 55%);
+    --color-text-soft: rgb(255 255 255 / 65%);
+    --color-text-strong: rgb(255 255 255 / 90%);
+
+    --color-black-10: rgb(0 0 0 / 10%);
+    --color-black-20: rgb(0 0 0 / 20%);
+    --color-black-55: rgb(0 0 0 / 55%);
+    --color-black-65: rgb(0 0 0 / 65%);
+    --color-black-90: rgb(0 0 0 / 90%);
+    --color-white-25: rgb(255 255 255 / 25%);
+    --color-white-60: rgb(255 255 255 / 60%);
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    transition: background-color 0.25s ease, color 0.25s ease;
+}

@@ -1,0 +1,155 @@
+/* ================================== */
+/* NAVIGATION BAR */
+/* ================================== */
+nav {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    z-index: 67;
+    justify-content: space-between;
+    background: var(--color-glass-bg);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--color-border-subtle);
+    padding-left: 150px;
+    padding-right: 200px;
+}
+
+.nav-title {
+    flex: 1;
+    font-size: 1rem;
+}
+
+.nav-title a {
+    color: var(--color-text-strong);
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.nav-logo {
+    width: 5rem;
+}
+
+.nav-list {
+    flex: 2;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.nav-list ul li {
+    list-style-type: none;
+    display: flex;
+    column-gap: 60px;
+    align-items: center;
+}
+
+.nav-list ul li a {
+    position: relative;
+    font-size: 1rem;
+    text-decoration: none;
+    color: var(--color-text-strong);
+}
+
+.nav-list ul li button {
+    position: relative;
+    color: var(--color-pill-text);
+    background: var(--color-pill-bg);
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+.nav-list ul li a:before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 1px;
+    width: 100%;
+    background: var(--color-ink);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.nav-list ul li a:hover::before {
+    transform: scale(1);
+}
+
+.nav-list ul li button{
+    border: none;
+    padding: 10px 30px;
+}
+
+.nav-menu{
+    display: none;
+}
+
+@media (max-width: 767px) {
+    nav {
+        padding-left: 0;
+        padding-right: 0;
+        justify-content: stretch;
+    }
+
+    .nav-title {
+        flex: 1;
+        font-size: 0.8rem;
+    }
+
+    .nav-title a {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        width: 100%;
+    }
+
+    .nav-logo {
+        grid-column: 1;
+        justify-self: start;
+    }
+
+    .nav-title h1 {
+        grid-column: 2;
+        text-align: center;
+        margin: 0;
+    }
+
+    .nav-list {
+        display: none;
+        justify-content: center;
+        align-items: center;    
+    }
+
+    .nav-list ul{
+        height: 100%;
+    }
+
+    .nav-list ul li {
+        height: 100%;
+        column-gap: 24px;
+        align-items: center;
+    }
+
+    .nav-list ul li a {
+        font-size: 0.8rem;
+    }
+
+    .nav-list ul li button {
+        padding: 5px 5px;
+        border-radius: 50%;
+    }
+
+    .nav-menu{
+        padding: 0 24px;
+        grid-column: 3;
+        justify-content: center;
+        align-content: center;
+        display: block;
+    }
+
+    .nav-menu button{
+        border: none;
+        background: none;
+        font-size: 1.2rem;
+    }
+}
