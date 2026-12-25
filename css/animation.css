@@ -41,24 +41,47 @@
 }
 
 @keyframes light-sweep {
-    0% {
+    0%{
         opacity: 0;
         transform: translateX(-60%);
     }
-    5% {
+    5%{
         opacity: 0.9;
     }
-    22% {
+    22%{
         opacity: 0.9;
     }
     25%,
-    99% {
+    99%{
         opacity: 0;
         transform: translateX(250%);
     }
-    100% {
+    100%{
         opacity: 0;
         transform: translateX(0%);
+    }
+}
+
+@keyframes pulse {
+    0%{
+        opacity: 0.5;
+        transform: translateY(32px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes teeter {
+    0%, 
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+    50%{
+        transform: scale(1.04);
+        opacity: 0.8;
     }
 }
 
