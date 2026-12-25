@@ -3,7 +3,7 @@
 /* ABOUT SECTION */
 /* ================================== */
 .about{
-    padding: 50px 0px;
+    padding: 50px 50px 150px 0;
     padding-right: 250px;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -80,6 +80,7 @@
 
 .about-card{
     display: grid;
+    grid-column-start: 2;
     grid-column: 2;
     border: 1px solid #f3f0e83d;
     border-radius: 12px;
@@ -99,3 +100,71 @@
     transition: filter 0.2s ease;
 }
 
+@media (max-width: 767px) {
+    .about{
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 34px 34px 100px 34px;
+        gap: 34px;
+    }
+
+    .about-title{
+        grid-column: 1;
+        padding-bottom: 24px;
+        font-size: 18px;
+        gap: 12px;
+        margin-left: 0px;
+    }
+
+    .about-content{
+        padding: 0;
+    }
+
+    .about-vscode-head{
+        font-size: 12px;
+    }
+
+    .about-vscode-body{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .about-vscode-body img{
+        grid-column: 1;
+    }
+
+    .about-vscode-body div{
+        padding: 10px 20px;
+        font-size: 16px;
+        justify-self: start;
+        display: flex;
+        gap: 4px;
+    }
+
+    .about-vscode-body div:last-child{
+        display: none;
+        align-items: center;
+        gap: 3px;
+        font-size: 8px;
+        justify-self: center;
+    }
+
+    .about-vscode-body div span{
+        border-radius: 16px;
+        padding: 5px 10px;
+    }
+
+    .about-paragraph p{
+        font-size: large;
+    }
+
+    .about-card{
+        grid-template-columns: 1fr;
+        grid-column-start: 1;
+        display: grid;
+    }
+
+    .about-card-body{
+        display: grid;
+    }
+}
