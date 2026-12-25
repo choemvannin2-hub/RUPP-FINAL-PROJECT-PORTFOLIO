@@ -65,13 +65,6 @@
 /* ================================== */
 /* Other */
 /* ================================== */
-.long-hyphen:before {
-    content: "";
-    display: inline-block;
-    width: 2.5rem;
-    height: 1px;
-    background-color: var(--color-ink);
-}
 
 .blur{
     filter: blur(2px);
