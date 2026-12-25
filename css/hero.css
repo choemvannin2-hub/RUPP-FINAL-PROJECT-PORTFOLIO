@@ -100,11 +100,11 @@
     letter-spacing: var(--leading-base);
     line-height: var(--leading-base);
     font-size: 1.2rem;
+    margin-right: 200px;
 }
 
 .hero-descrip div {
     flex: 1;
-    display: flex;
     align-items: center;
 }
 
@@ -113,10 +113,10 @@
     gap: 14px;
     align-items: center;
     justify-content: center;
-    padding-left: 30px;
+    padding-left: 10px;
     padding-right: 8px;
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
     text-decoration: none;
     color: var(--color-text-strong);
     border: 1px solid var(--color-border-muted);
@@ -128,7 +128,7 @@
 .hero-descrip div a span {
     background-color: rgb(211, 245, 15);
     color: #171914;
-    padding: 12px;
+    padding: 6px 10px;
     border-radius: 50%;
     text-align: center;
     font-size: 1rem;
@@ -163,9 +163,17 @@
     background-color: var(--color-card-bg);
 }
 
+.long-hyphen:before {
+    content: "";
+    display: inline-block;
+    width: 2.5rem;
+    height: 1px;
+    background-color: var(--color-ink);
+}
+
 @media (max-width: 767px) {
     .hero {
-        padding: 200px 100px;
+        padding: 200px 185px;
         grid-template-columns: 1fr;
         justify-content: center;
         gap: 52px;
@@ -173,15 +181,18 @@
 
     .hero-title {
         line-height: 1rem;
+        justify-self: center;
     }
 
     .hero-title p {
-        font-size: 0.6rem;
+        font-size: 0.5rem;
+        letter-spacing: 0.1rem;
     }
 
     .hero-title h2 {
-        line-height: 5rem;
-        font-size: 6rem;
+        text-align: center;
+        line-height: 4rem;
+        font-size: 4rem;
         font-weight: 900;
     }
 
@@ -190,12 +201,15 @@
         grid-template-columns: 1fr;
         justify-content: center;
         gap: 24px;
+        font-size: 10px;
         /* background-color: aqua; */
     }
 
     .hero-card{
         grid-column-start: 1;
         justify-self: center;
+        width: 220px;
+        height: 290px;
     }
 
     .hero-descrip {
@@ -203,10 +217,24 @@
         gap: 54px;
     }
 
+    .hero-descrip p {
+        text-align: justify;
+        font-size: 14px;
+        margin-right: 0;
+    }
+
     .hero-descrip div {
         flex: 1;
         display: flex;
         align-items: center;
         justify-self: center;
+    }
+
+    .long-hyphen:before {
+        content: "";
+        display: inline-block;
+        width: 1rem;
+        height: 1px;
+        background-color: var(--color-ink);
     }
 }
