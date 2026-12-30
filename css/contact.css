@@ -1,0 +1,212 @@
+.contact {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 640px;
+    margin: 12px 11px 10px;
+    padding: clamp(64px, 7.5vw, 116px) clamp(28px, 7.1vw, 108px) 48px;
+    border-radius: 48px;
+    background: #171914;
+    color: #f9f9f7;
+    border: 1px solid var(--color-card-border);
+}
+
+.contact-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 1280px;
+    min-height: 520px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-circle {
+    position: absolute;
+    z-index: 0;
+    top: -178px;
+    right: -4px;
+    width: clamp(260px, 31vw, 470px);
+    aspect-ratio: 1;
+    border: clamp(70px, 8vw, 120px) solid #c9ed4c;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.contact-hyphen {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #899096;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+
+.contact-hyphen span {
+    width: 32px;
+    height: 1px;
+    background: #899096;
+}
+
+.contact h2 {
+    position: relative;
+    max-width: 1150px;
+    margin: 38px 0 42px;
+    font-size: clamp(56px, 8.8vw, 136px);
+    line-height: .94;
+    letter-spacing: -.075em;
+    font-weight: 800;
+}
+
+.contact h2 em {
+    color: #d4ff48;
+    font-style: normal;
+}
+
+.contact-details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding-top: 32px;
+    border-top: 1px solid rgb(255 255 255 / 16%);
+}
+
+.contact-details > p {
+    color: #a8afb4;
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+.contact-email {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.contact-arrow {
+    display: grid;
+    width: 56px;
+    height: 56px;
+    place-items: center;
+    border-radius: 50%;
+    background: #fff;
+    color: #171914;
+    font-size: 23px;
+    transition: transform .2s ease, background .2s ease;
+}
+
+.contact-email:hover .contact-arrow {
+    transform: translate(3px, -3px);
+    background: #d4ff48;
+}
+
+.contact-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: auto;
+    padding-top: 70px;
+    color: #858d91;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .13em;
+}
+
+.contact-footer nav {
+    display: flex;
+    gap: 28px;
+}
+
+.contact-footer a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.contact-footer a:hover,
+.contact-footer a:focus-visible {
+    color: #d4ff48;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 700px) {
+    .contact {
+        min-height: 590px;
+        margin-inline: 8px;
+        padding: 62px 26px 32px;
+        border-radius: 30px;
+    }
+
+    .contact-inner { 
+        min-height: 490px; 
+    }
+
+    .contact-circle {
+        top: -78px;
+        right: -90px;
+        width: 250px;
+        border-width: 62px;
+    }
+
+    .contact h2 {
+        margin: 48px 0 34px;
+        font-size: clamp(52px, 12vw, 82px);
+        letter-spacing: -.07em;
+    }
+
+    .contact-details {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 26px;
+        padding-top: 24px;
+    }
+
+    .contact-details > p { 
+        font-size: 15px; 
+    }
+    .desktop-break { 
+        display: none; 
+    }
+    .contact-email { 
+        gap: 14px; font-size: 14px; 
+    }
+    .contact-arrow { 
+        width: 46px; height: 46px; 
+    }
+
+    .contact-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 46px;
+        font-size: 10px;
+    }
+
+    .contact-footer nav { 
+        gap: 20px; 
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-arrow, .contact-footer a { 
+        transition: none; 
+    }
+}
