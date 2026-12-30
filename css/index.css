@@ -13,8 +13,6 @@ html {
 
 :root {
     --font-main: "Manrope", sans-serif;
-    --leading-base: 1.6;
-
     --color-background: #f3f0e8;
     --color-foreground: #171914;
     --color-white: #191818;
@@ -40,6 +38,10 @@ html {
     --color-black-90: rgb(0 0 0 / 90%);
     --color-white-25: rgb(255 255 255 / 25%);
     --color-white-60: rgb(255 255 255 / 60%);
+
+    /* Card in skills section */
+    --color-skill-card-bg: #262823;
+    /* --color-frontend-skill: #B5E2D0; */
 }
 
 .dark-mode {
